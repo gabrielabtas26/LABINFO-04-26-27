@@ -1,0 +1,17 @@
+    1  pwd
+    2  ls
+    3  printf "Gabriela Barbosa Tavares Arantes e Silva\n141191\n" > identificacao.txt
+    4  cat identificacao.txt
+    5  git add identificacao.txt
+    6  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+    7  git push
+    8  mkdir js css
+    9  cd js
+   10  echo //ficheiro de script > script.js
+   11  cat script.js
+   12  touch ../css/style.css
+   13  ls -la ../css/style.css
+   14  cd ..
+   15  pwd
+   16  ls -la
+   17  history > cmdsTarefa2.txt
