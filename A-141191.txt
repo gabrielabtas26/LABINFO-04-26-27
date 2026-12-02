@@ -1,0 +1,140 @@
+NOME: Gabriela Barbosa Tavares Arantes e Silva
+NMEC: 141191
+
+
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ pwd
+/workspaces/LABINFO-04-26-27
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ ls
+README.md
+
+#Tarefa1:
+
+printf "Gabriela Barbosa Tavares Arantes e Silva\n141191\n" > identificacao.txt
+cat identificacao.txt
+git add identificacao.txt
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+git push
+
+#Tarefa2:
+
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ mkdir js css
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ cd js
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27/js (main) $ echo //fichei
+ro de script > script.js
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27/js (main) $ cat script.js
+//ficheiro de script
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27/js (main) $ touch ../css/style.css
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27/js (main) $ ls -la ../css/style.css
+-rw-rw-rw- 1 codespace codespace 0 Dec  2 11:37 ../css/style.css
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27/js (main) $ cd ..
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ pwd
+/workspaces/LABINFO-04-26-27
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ ls -la
+total 28
+drwxrwxrwx+ 5 codespace root      4096 Dec  2 11:34 .
+drwxr-xrwx+ 5 codespace root      4096 Dec  2 11:15 ..
+drwxrwxrwx+ 8 codespace root      4096 Dec  2 11:31 .git
+-rw-rw-rw-  1 codespace root        40 Dec  2 11:14 README.md
+drwxrwxrwx+ 2 codespace codespace 4096 Dec  2 11:37 css
+-rw-rw-rw-  1 codespace codespace   48 Dec  2 11:29 identificacao.txt
+drwxrwxrwx+ 2 codespace codespace 4096 Dec  2 11:36 js
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ history > cmdsTarefa2.txt
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ ls -la cmdsTarefa2.txt
+-rw-rw-rw- 1 codespace codespace 489 Dec  2 11:39 cmdsTarefa2.txt
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ git add .
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ git commit -m "2º tarefa concluida: pastas js e css criadas"
+[main 82090c1] 2º tarefa concluida: pastas js e css criadas
+ 3 files changed, 18 insertions(+)
+ create mode 100644 cmdsTarefa2.txt
+ create mode 100644 css/style.css
+ create mode 100644 js/script.js
+@gabrielabtas26 ➜ /workspaces/LABINFO-04-26-27 (main) $ git push origin main
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (7/7), 801 bytes | 801.00 KiB/s, done.
+Total 7 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/gabrielabtas26/LABINFO-04-26-27
+   32316ab..82090c1  main -> main
+
+
+#Tarefa3:
+
+gabri@GabrielaArantes UCRT64 ~
+$ cd ~/Documents
+
+gabri@GabrielaArantes UCRT64 ~/Documents
+$ git clone https://github.com/gabrielabtas26/LABINFO-04-26-27.git
+Cloning into 'LABINFO-04-26-27'...
+remote: Enumerating objects: 13, done.
+remote: Counting objects: 100% (13/13), done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 13 (delta 1), reused 9 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (13/13), done.
+Resolving deltas: 100% (1/1), done.
+
+gabri@GabrielaArantes UCRT64 ~/Documents
+$ cd LABINFO-04-26-27
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ code .
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ ls
+README.md  cmdsTarefa2.txt  css/  identificacao.txt  js/
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ git add index.html
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ git commit -m "3ª tarefa concluida"
+[main b0b462d] 3ª tarefa concluida
+ 1 file changed, 21 insertions(+)
+ create mode 100644 index.html
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ git push
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 641 bytes | 641.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/gabrielabtas26/LABINFO-04-26-27.git
+   82090c1..b0b462d  main -> main
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+
+#Tarefa4:
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ ls
+README.md  cmdsTarefa2.txt  css/  identificacao.txt  index.html  js/
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ git add index.html
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ git commit -m "4ª tarefa"
+[main 97b51cf] 4ª tarefa
+ 1 file changed, 42 insertions(+), 8 deletions(-)
+
+gabri@GabrielaArantes UCRT64 ~/Documents/LABINFO-04-26-27 (main)
+$ git push origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 914 bytes | 914.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/gabrielabtas26/LABINFO-04-26-27.git
+   b0b462d..97b51cf  main -> main
